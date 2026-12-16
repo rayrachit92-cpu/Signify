@@ -1,0 +1,31 @@
+{
+  "exact_match_pct": 2.15,
+  "exact_matches": 2,
+  "total_samples": 93,
+  "word_error_rate_pct": 92.12,
+  "total_word_errors": 304,
+  "total_reference_tokens": 330,
+  "distinct_tokens_predicted": 64,
+  "top_5_predictions": [
+    [
+      "YOU",
+      46
+    ],
+    [
+      "I",
+      21
+    ],
+    [
+      "ME",
+      10
+    ],
+    [
+      "IT",
+      10
+    ],
+    [
+      "REPEAT",
+      8
+    ]
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "model_key": "fingerspelling_v1",
+  "model_type": "BiLSTMCTC(hidden=192, layers=2)",
+  "vocab_size": 26,
+  "input_features": 126,
+  "feature_config": {
+    "name": "hand_126_scaled_v2",
+    "feature_dim": 126,
+    "hand_dim": 126,
+    "pose_dim": 0,
+    "face_dim": 0,
+    "wrist_relative": true,
+    "scale_normalize": true,
+    "canonical_handedness": true,
+    "version": "2.0"
+  },
+  "best_epoch": 37,
+  "best_val_cer": 13.28,
+  "total_samples": 192,
+  "word_exact_match_pct": 10.94,
+  "character_error_rate_pct": 26.21,
+  "mean_char_edit_distance": 2.71,
+  "total_char_errors": 521,
+  "total_ref_chars": 1988,
+  "distinct_chars_predicted": 25,
+  "top_10_predicted_chars": [
+    [
+      "A",
+      372
+    ],
+    [
+      "R",
+      161
+    ],
+    [
+      "I",
+      153
+    ],
+    [
+      "N",
+      150
+    ],
+    [
+      "S",
+      124
+    ],
+    [
+      "L",
+      124
+    ],
+    [
+      "H",
+      122
+    ],
+    [
+      "E",
+      106
+    ],
+    [
+      "D",
+      76
+    ],
+    [
+      "M",
+      75
+    ]
+  ],
+  "samples_preview": [
+    {
+      "expected": "NURSULTAN",
+      "predicted": "INURSUTAN"
+    },
+    {
+      "expected": "VINESHPHOGAT",
+      "predicted": "VINESHPHGAT"
+    },
+    {
+      "expected": "BAJRANGPUNIA",
+      "predicted": "BAERANGAKPOUNLA"
+    },
+    {
+      "expected": "RAVIKUMARDAHIYA",
+      "predicted": "RAVIJAMNALARUIDAHYA"
+    },
+    {
+      "expected": "VIDISHABALIYAN",
+      "predicted": "VIDHABALIYAN"
+    },
+    {
+      "expected": "DEEPAMALIK",
+      "predicted": "DEPAMALIJE"
+    },
+    {
+      "expected": "ANUSHKASHETTY",
+      "predicted": "ASHKASHETY"
+    },
+    {
+      "expected": "BILLA",
+      "predicted": "BILA"
+    }
+  ]
+}

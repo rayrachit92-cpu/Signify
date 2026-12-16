@@ -1,0 +1,304 @@
+{
+  "isolated_v1": {
+    "model_key": "isolated_v1",
+    "model_name": "Isolated ISL Classifier v1 (Preserved)",
+    "model_version": "v1",
+    "task_type": "isolated",
+    "training_dataset": "/Users/rachitray/Downloads/SignBridge_AI_ISL_Dataset_Project/backend/data/isolated_signs_v1.npz",
+    "input_feature_size": 126,
+    "vocab_size": 113,
+    "architecture": "IsolatedSignClassifier(input=126, hidden=256, res=2)",
+    "checkpoint_path": "/Users/rachitray/Downloads/SignBridge_AI_ISL_Dataset_Project/backend/models/isolated_sign_model_v1.pt",
+    "vocab_path": "/Users/rachitray/Downloads/SignBridge_AI_ISL_Dataset_Project/backend/data/isolated_vocab_v1.json",
+    "feature_config": {
+      "name": "hand_126_v1",
+      "feature_dim": 126,
+      "hand_dim": 126,
+      "pose_dim": 0,
+      "face_dim": 0,
+      "wrist_relative": true,
+      "scale_normalize": false,
+      "canonical_handedness": true,
+      "version": "1.0"
+    },
+    "val_metrics": {
+      "best_val_accuracy": 31.3
+    },
+    "test_metrics": {
+      "test_top1_accuracy": 26.04,
+      "test_top3_accuracy": 44.38
+    },
+    "trained_at": "2026-12-16T13:33:50+0530"
+  },
+  "isolated_v2": {
+    "model_key": "isolated_v2",
+    "model_name": "Isolated ISL Classifier v2 (Scale-Normalized)",
+    "model_version": "v2",
+    "task_type": "isolated",
+    "training_dataset": "/Users/rachitray/Downloads/SignBridge_AI_ISL_Dataset_Project/backend/data/isolated_signs_v1.npz",
+    "input_feature_size": 126,
+    "vocab_size": 113,
+    "architecture": "IsolatedSignClassifier(input=126, hidden=256, res=2, scale_norm=True)",
+    "checkpoint_path": "/Users/rachitray/Downloads/SignBridge_AI_ISL_Dataset_Project/backend/models/isolated_sign_model_v2.pt",
+    "vocab_path": "/Users/rachitray/Downloads/SignBridge_AI_ISL_Dataset_Project/backend/data/isolated_vocab_v1.json",
+    "feature_config": {
+      "name": "hand_126_scaled_v2",
+      "feature_dim": 126,
+      "hand_dim": 126,
+      "pose_dim": 0,
+      "face_dim": 0,
+      "wrist_relative": true,
+      "scale_normalize": true,
+      "canonical_handedness": true,
+      "version": "2.0"
+    },
+    "val_metrics": {
+      "best_val_accuracy": 36.64,
+      "best_epoch": 43
+    },
+    "test_metrics": {
+      "test_top1_accuracy": 30.77,
+      "test_top3_accuracy": 47.93,
+      "macro_f1": 19.44
+    },
+    "trained_at": "2026-12-16T13:33:50+0530"
+  },
+  "continuous_v1": {
+    "model_key": "continuous_v1",
+    "model_name": "Continuous ISL Frame BiLSTM-CTC v1",
+    "model_version": "v1",
+    "task_type": "continuous",
+    "training_dataset": "/Users/rachitray/Downloads/SignBridge_AI_ISL_Dataset_Project/backend/data/frame_sequences_v1.npz",
+    "input_feature_size": 126,
+    "vocab_size": 164,
+    "architecture": "BiLSTMCTC(input=126, hidden=128, layers=2)",
+    "checkpoint_path": "/Users/rachitray/Downloads/SignBridge_AI_ISL_Dataset_Project/backend/models/frame_bilstm_ctc_v1.pt",
+    "vocab_path": "/Users/rachitray/Downloads/SignBridge_AI_ISL_Dataset_Project/backend/data/frame_vocab_v1.json",
+    "feature_config": {
+      "name": "hand_126_v1",
+      "feature_dim": 126,
+      "hand_dim": 126,
+      "pose_dim": 0,
+      "face_dim": 0,
+      "wrist_relative": true,
+      "scale_normalize": false,
+      "canonical_handedness": true,
+      "version": "1.0"
+    },
+    "val_metrics": {
+      "best_epoch": 1,
+      "val_loss": 5.654635844023331,
+      "val_exact_pct": 0.0,
+      "val_wer": 100.0,
+      "min_val_loss_history": 5.6546
+    },
+    "test_metrics": {
+      "exact_match_pct": 0.0,
+      "exact_matches": 0,
+      "total_samples": 61,
+      "word_error_rate_pct": 100.0,
+      "total_word_errors": 190,
+      "total_reference_tokens": 190,
+      "distinct_tokens_predicted": 0,
+      "top_5_predictions": []
+    },
+    "trained_at": "2026-12-16T13:37:04+0530"
+  },
+  "alphabet_v1": {
+    "model_key": "alphabet_v1",
+    "model_name": "ISL Alphabet Classifier v1",
+    "model_version": "v1",
+    "task_type": "alphabet",
+    "training_dataset": "/Users/rachitray/Downloads/SignBridge_AI_ISL_Dataset_Project/datasets/processed/alphabet/alphabet_v1.npz",
+    "input_feature_size": 126,
+    "vocab_size": 26,
+    "architecture": "IsolatedSignClassifier(input=126, hidden=256, res=2)",
+    "checkpoint_path": "/Users/rachitray/Downloads/SignBridge_AI_ISL_Dataset_Project/backend/models/alphabet_classifier_v1.pt",
+    "vocab_path": "/Users/rachitray/Downloads/SignBridge_AI_ISL_Dataset_Project/datasets/processed/alphabet/alphabet_vocab_v1.json",
+    "feature_config": {
+      "name": "hand_126_scaled_v2",
+      "feature_dim": 126,
+      "hand_dim": 126,
+      "pose_dim": 0,
+      "face_dim": 0,
+      "wrist_relative": true,
+      "scale_normalize": true,
+      "canonical_handedness": true,
+      "version": "2.0"
+    },
+    "val_metrics": {
+      "best_val_accuracy": 78.2,
+      "best_epoch": 43
+    },
+    "test_metrics": {
+      "test_top1_accuracy": 76.14,
+      "macro_f1": 76.17,
+      "total_test_samples": 1186
+    },
+    "trained_at": "2026-12-16T14:32:59+0530"
+  },
+  "fingerspelling_v1": {
+    "model_key": "fingerspelling_v1",
+    "model_name": "ISL Continuous Fingerspelling BiLSTM-CTC v1",
+    "model_version": "v1",
+    "task_type": "fingerspelling",
+    "training_dataset": "datasets/processed/fingerspelling/fingerspelling_v1.npz",
+    "input_feature_size": 126,
+    "vocab_size": 26,
+    "architecture": "BiLSTMCTC(input=126, hidden=192, layers=2)",
+    "checkpoint_path": "backend/models/fingerspelling_bilstm_ctc_v1.pt",
+    "vocab_path": "datasets/processed/fingerspelling/fingerspelling_vocab_v1.json",
+    "feature_config": {
+      "name": "hand_126_scaled_v2",
+      "feature_dim": 126,
+      "hand_dim": 126,
+      "pose_dim": 0,
+      "face_dim": 0,
+      "wrist_relative": true,
+      "scale_normalize": true,
+      "canonical_handedness": true,
+      "version": "2.0"
+    },
+    "val_metrics": {
+      "best_val_cer": 13.28,
+      "best_epoch": 37
+    },
+    "test_metrics": {
+      "character_error_rate_pct": 26.21,
+      "word_exact_match_pct": 10.94,
+      "total_test_samples": 192
+    },
+    "trained_at": "2026-12-16T14:35:24+0530"
+  },
+  "isolated_v3": {
+    "model_key": "isolated_v3",
+    "model_name": "Isolated ISL Geometric Cosine Classifier v3",
+    "model_version": "v3",
+    "task_type": "isolated",
+    "training_dataset": "/Users/rachitray/Downloads/SignBridge_AI_ISL_Dataset_Project/backend/data/isolated_signs_v1.npz",
+    "input_feature_size": 126,
+    "vocab_size": 113,
+    "architecture": "IsolatedGeometricClassifier(input=126+30geom, hidden=320, cosine_head)",
+    "checkpoint_path": "/Users/rachitray/Downloads/SignBridge_AI_ISL_Dataset_Project/backend/models/isolated_sign_model_v3.pt",
+    "vocab_path": "/Users/rachitray/Downloads/SignBridge_AI_ISL_Dataset_Project/backend/data/isolated_vocab_v1.json",
+    "feature_config": {
+      "name": "hand_126_scaled_v2",
+      "feature_dim": 126,
+      "hand_dim": 126,
+      "pose_dim": 0,
+      "face_dim": 0,
+      "wrist_relative": true,
+      "scale_normalize": true,
+      "canonical_handedness": true,
+      "version": "2.0"
+    },
+    "val_metrics": {
+      "best_val_accuracy": 36.64,
+      "best_epoch": 44
+    },
+    "test_metrics": {
+      "test_top1_accuracy": 30.77,
+      "test_top3_accuracy": 50.3,
+      "macro_f1": 17.91
+    },
+    "trained_at": "2026-12-16T14:36:06+0530"
+  },
+  "continuous_v2": {
+    "model_key": "continuous_v2",
+    "model_name": "Continuous ISL Frame BiLSTM-CTCV2 (Group-Split + Velocity)",
+    "model_version": "v2",
+    "task_type": "continuous",
+    "training_dataset": "backend/data/frame_sequences_v1.npz",
+    "input_feature_size": 126,
+    "vocab_size": 164,
+    "architecture": "BiLSTMCTCV2(input=126->252 scaled+vel, hidden=192, layers=2)",
+    "checkpoint_path": "backend/models/frame_bilstm_ctc_v2.pt",
+    "vocab_path": "backend/data/frame_vocab_v1.json",
+    "feature_config": {
+      "name": "hand_126_scaled_v2",
+      "feature_dim": 126,
+      "hand_dim": 126,
+      "pose_dim": 0,
+      "face_dim": 0,
+      "wrist_relative": true,
+      "scale_normalize": true,
+      "canonical_handedness": true,
+      "version": "2.0"
+    },
+    "val_metrics": {
+      "best_epoch": 23,
+      "val_wer": 71.98,
+      "val_exact_pct": 6.25,
+      "val_loss": 3.9421
+    },
+    "test_metrics": {
+      "exact_match_pct": 2.15,
+      "exact_matches": 2,
+      "total_samples": 93,
+      "word_error_rate_pct": 92.12,
+      "total_word_errors": 304,
+      "total_reference_tokens": 330,
+      "distinct_tokens_predicted": 64,
+      "top_5_predictions": [
+        [
+          "YOU",
+          46
+        ],
+        [
+          "I",
+          21
+        ],
+        [
+          "ME",
+          10
+        ],
+        [
+          "IT",
+          10
+        ],
+        [
+          "REPEAT",
+          8
+        ]
+      ]
+    },
+    "trained_at": "2026-12-16T14:37:27+0530"
+  },
+  "isolated_v4": {
+    "model_key": "isolated_v4",
+    "model_name": "Isolated ISL Sign Classifier (v4 No-Sign Gated)",
+    "model_version": "v4",
+    "task_type": "isolated_signs",
+    "training_dataset": "/Users/rachitray/Downloads/SignBridge_AI_ISL_Dataset_Project/backend/data/isolated_signs_with_nosign_v4.npz",
+    "input_feature_size": 126,
+    "vocab_size": 114,
+    "architecture": "IsolatedGeometricClassifier",
+    "checkpoint_path": "/Users/rachitray/Downloads/SignBridge_AI_ISL_Dataset_Project/backend/models/isolated_sign_model_v4.pt",
+    "vocab_path": "/Users/rachitray/Downloads/SignBridge_AI_ISL_Dataset_Project/backend/data/isolated_vocab_v4.json",
+    "feature_config": {
+      "name": "hand_126_scaled_v2",
+      "feature_dim": 126,
+      "hand_dim": 126,
+      "pose_dim": 0,
+      "face_dim": 0,
+      "wrist_relative": true,
+      "scale_normalize": true,
+      "canonical_handedness": true,
+      "version": "2.0"
+    },
+    "val_metrics": {
+      "best_val_combined": 57.18,
+      "best_epoch": 31,
+      "tau_candidate": 0.28,
+      "tau_final": 0.35,
+      "margin_min": 0.04
+    },
+    "test_metrics": {
+      "valid_sign_top1_pct": 32.72,
+      "valid_sign_top3_pct": 51.85,
+      "nosign_gated_fpr_pct": 1.42,
+      "nosign_gated_tnr_pct": 98.58
+    },
+    "trained_at": "2026-12-16T15:15:44+0530"
+  }
+}

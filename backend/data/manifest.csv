@@ -1,0 +1,488 @@
+video_path,text,sentence,signer_id,split
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/are you free today/free (2).MP4,YOU FREE TODAY,are you free today,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/are you free today/free (3).MP4,YOU FREE TODAY,are you free today,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/are you free today/free (4).MP4,YOU FREE TODAY,are you free today,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/are you free today/free (5).MP4,YOU FREE TODAY,are you free today,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/are you free today/free.MP4,YOU FREE TODAY,are you free today,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/are you hiding something/MVI_6209.MP4,YOU HIDE SOMETHING,are you hiding something,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/are you hiding something/MVI_6507.MP4,YOU HIDE SOMETHING,are you hiding something,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/are you hiding something/MVI_6685.MP4,YOU HIDE SOMETHING,are you hiding something,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/are you hiding something/MVI_6817.MP4,YOU HIDE SOMETHING,are you hiding something,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/are you hiding something/MVI_6958.MP4,YOU HIDE SOMETHING,are you hiding something,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/bring water for me/bring water for me (1).MP4,BRING WATER ME,bring water for me,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/bring water for me/bring water for me (3).MP4,BRING WATER ME,bring water for me,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/bring water for me/bring water for me (4).MP4,BRING WATER ME,bring water for me,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/bring water for me/bring water for me (5).MP4,BRING WATER ME,bring water for me,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/bring water for me/bring water for me (8).MP4,BRING WATER ME,bring water for me,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/can i help you/cannot help.MP4,I HELP YOU,can i help you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/can i help you/help (2).MP4,I HELP YOU,can i help you,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/can i help you/help (3).MP4,I HELP YOU,can i help you,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/can i help you/help (4).MP4,I HELP YOU,can i help you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/can i help you/help (5).MP4,I HELP YOU,can i help you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/can i help you/help.MP4,I HELP YOU,can i help you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/can you repeat that please/can you repeat that please (1).MP4,YOU REPEAT PLEASE,can you repeat that please,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/can you repeat that please/can you repeat that please (3).MP4,YOU REPEAT PLEASE,can you repeat that please,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/can you repeat that please/can you repeat that please (4).MP4,YOU REPEAT PLEASE,can you repeat that please,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/can you repeat that please/can you repeat that please (5).MP4,YOU REPEAT PLEASE,can you repeat that please,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/can you repeat that please/can you repeat that please (6).MP4,YOU REPEAT PLEASE,can you repeat that please,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/comb your hair/comb (2).MP4,COMB YOU HAIR,comb your hair,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/comb your hair/comb (3).MP4,COMB YOU HAIR,comb your hair,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/comb your hair/comb (4).MP4,COMB YOU HAIR,comb your hair,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/comb your hair/comb (5).MP4,COMB YOU HAIR,comb your hair,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/comb your hair/comb.MP4,COMB YOU HAIR,comb your hair,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/congratulations/congratulations (3).MP4,CONGRATULATIIONS,congratulations,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/congratulations/congratulations (4).MP4,CONGRATULATIIONS,congratulations,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/congratulations/congratulations (5).MP4,CONGRATULATIIONS,congratulations,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/congratulations/congratulations (6).MP4,CONGRATULATIIONS,congratulations,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/congratulations/congratulations (7).MP4,CONGRATULATIIONS,congratulations,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/could you please talk slower/could you please talk slower (3).MP4,YOU PLEASE TALK SLOWER,could you please talk slower,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/could you please talk slower/could you please talk slower (4).MP4,YOU PLEASE TALK SLOWER,could you please talk slower,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/could you please talk slower/could you please talk slower (5).MP4,YOU PLEASE TALK SLOWER,could you please talk slower,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/could you please talk slower/could you please talk slower (6).MP4,YOU PLEASE TALK SLOWER,could you please talk slower,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/could you please talk slower/could you please talk slower (7).MP4,YOU PLEASE TALK SLOWER,could you please talk slower,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do me a favour/favour (2).MP4,DO ME FAVOUR,do me a favour,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do me a favour/favour (3).MP4,DO ME FAVOUR,do me a favour,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do me a favour/favour (4).MP4,DO ME FAVOUR,do me a favour,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do me a favour/favour (5).MP4,DO ME FAVOUR,do me a favour,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do me a favour/favour.MP4,DO ME FAVOUR,do me a favour,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not abuse him/abuse (2).MP4,DONOT ABUSE HIM,do not abuse him,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not abuse him/abuse (3).MP4,DONOT ABUSE HIM,do not abuse him,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not abuse him/abuse (4).MP4,DONOT ABUSE HIM,do not abuse him,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not abuse him/abuse.MP4,DONOT ABUSE HIM,do not abuse him,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not be stubborn/stubborn (2).MP4,DONOT BE STUBBORN,do not be stubborn,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not be stubborn/stubborn (3).MP4,DONOT BE STUBBORN,do not be stubborn,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not be stubborn/stubborn (4).MP4,DONOT BE STUBBORN,do not be stubborn,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not be stubborn/stubborn.MP4,DONOT BE STUBBORN,do not be stubborn,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not hurt me/hurt me (2).MP4,DONOT HURT ME,do not hurt me,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not hurt me/hurt me (3).MP4,DONOT HURT ME,do not hurt me,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not hurt me/hurt me (4).MP4,DONOT HURT ME,do not hurt me,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not hurt me/hurt me.MP4,DONOT HURT ME,do not hurt me,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not hurt me/hurt.MP4,DONOT HURT ME,do not hurt me,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not make me angry/me angry (2).MP4,DO NOT MAKE ME ANGRY,do not make me angry,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not make me angry/me angry (3).MP4,DO NOT MAKE ME ANGRY,do not make me angry,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not make me angry/me angry (4).MP4,DO NOT MAKE ME ANGRY,do not make me angry,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not make me angry/me angry (5).MP4,DO NOT MAKE ME ANGRY,do not make me angry,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not make me angry/me angry.MP4,DO NOT MAKE ME ANGRY,do not make me angry,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not take it to the heart/heart (2).MP4,DO NOT TAKE IT HEART,do not take it to the heart,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not take it to the heart/heart (3).MP4,DO NOT TAKE IT HEART,do not take it to the heart,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not take it to the heart/heart (4).MP4,DO NOT TAKE IT HEART,do not take it to the heart,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not take it to the heart/heart (5).MP4,DO NOT TAKE IT HEART,do not take it to the heart,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not take it to the heart/heart.MP4,DO NOT TAKE IT HEART,do not take it to the heart,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not worry/MVI_6633.MP4,DO NOT WORRY,do not worry,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not worry/worry (2).MP4,DO NOT WORRY,do not worry,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not worry/worry (3).MP4,DO NOT WORRY,do not worry,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not worry/worry (4).MP4,DO NOT WORRY,do not worry,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not worry/worry.MP4,DO NOT WORRY,do not worry,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do you need something/need something (2).MP4,DO YOU NEED SOMETHING,do you need something,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do you need something/need something.MP4,DO YOU NEED SOMETHING,do you need something,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do you need something/something (2).MP4,DO YOU NEED SOMETHING,do you need something,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do you need something/something (3).MP4,DO YOU NEED SOMETHING,do you need something,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/do you need something/something.MP4,DO YOU NEED SOMETHING,do you need something,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/go and sleep/sleep (2).MP4,GO SLEEP,go and sleep,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/go and sleep/sleep (3).MP4,GO SLEEP,go and sleep,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/go and sleep/sleep (4).MP4,GO SLEEP,go and sleep,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/go and sleep/sleep (5).MP4,GO SLEEP,go and sleep,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/go and sleep/sleep (6).MP4,GO SLEEP,go and sleep,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/go and sleep/sleep.MP4,GO SLEEP,go and sleep,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/had your food/food (2).MP4,YOUR FOOD,had your food,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/had your food/food (3).MP4,YOUR FOOD,had your food,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/had your food/food (4).MP4,YOUR FOOD,had your food,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/had your food/food (5).MP4,YOUR FOOD,had your food,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/had your food/food.MP4,YOUR FOOD,had your food,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/he came by train/train (2).MP4,HE CAME TRAIN,he came by train,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/he came by train/train (3).MP4,HE CAME TRAIN,he came by train,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/he came by train/train (4).MP4,HE CAME TRAIN,he came by train,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/he came by train/train (5).MP4,HE CAME TRAIN,he came by train,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/he came by train/train.MP4,HE CAME TRAIN,he came by train,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/He is going into the room/MVI_6503.MP4,HE GO  INTO  ROOM,He is going into the room,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/He is going into the room/room (2).MP4,HE GO  INTO  ROOM,He is going into the room,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/He is going into the room/room (3).MP4,HE GO  INTO  ROOM,He is going into the room,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/He is going into the room/room (4).MP4,HE GO  INTO  ROOM,He is going into the room,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/He is going into the room/room.MP4,HE GO  INTO  ROOM,He is going into the room,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/he is on the way/way (2).MP4,HE ON WAY,he is on the way,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/he is on the way/way (3).MP4,HE ON WAY,he is on the way,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/he is on the way/way (4).MP4,HE ON WAY,he is on the way,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/he is on the way/way.MP4,HE ON WAY,he is on the way,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/he she is my friend/friend (2).MP4,HE SHE MY FRIEND,he she is my friend,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/he she is my friend/friend (3).MP4,HE SHE MY FRIEND,he she is my friend,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/he she is my friend/friend (4).MP4,HE SHE MY FRIEND,he she is my friend,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/he she is my friend/friend.MP4,HE SHE MY FRIEND,he she is my friend,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/he she is my friend/MVI_6500.MP4,HE SHE MY FRIEND,he she is my friend,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/he would be coming today/today (2).MP4,HE COMING TODAY,he would be coming today,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/he would be coming today/today (3).MP4,HE COMING TODAY,he would be coming today,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/he would be coming today/today (4).MP4,HE COMING TODAY,he would be coming today,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/he would be coming today/today (5).MP4,HE COMING TODAY,he would be coming today,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/he would be coming today/today.MP4,HE COMING TODAY,he would be coming today,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/help me/help me (1).MP4,HELP ME,help me,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/help me/help me (3).MP4,HELP ME,help me,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/help me/help me (4).MP4,HELP ME,help me,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/help me/help me (5).MP4,HELP ME,help me,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/help me/help me (8).MP4,HELP ME,help me,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/hi how are you/hi how are you (3).MP4,HI HOW YOU,hi how are you,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/hi how are you/hi how are you (4).MP4,HI HOW YOU,hi how are you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/hi how are you/hi how are you (5).MP4,HI HOW YOU,hi how are you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/hi how are you/hi how are you (6).MP4,HI HOW YOU,hi how are you,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/hi how are you/hi how are you (7).MP4,HI HOW YOU,hi how are you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/how are things/things (2).MP4,HOW THINGS,how are things,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/how are things/things (3).MP4,HOW THINGS,how are things,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/how are things/things (4).MP4,HOW THINGS,how are things,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/how are things/things.MP4,HOW THINGS,how are things,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/how can i help you/how can i help you (3).MP4,HOW I HELP YOU,how can i help you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/how can i help you/how can i help you (4).MP4,HOW I HELP YOU,how can i help you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/how can i help you/how can i help you (5).MP4,HOW I HELP YOU,how can i help you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/how can i help you/how can i help you (6).MP4,HOW I HELP YOU,how can i help you,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/how can i help you/how can i help you (7).MP4,HOW I HELP YOU,how can i help you,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/how can i trust you/trust (2).MP4,HOW I TRUST YOU,how can i trust you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/how can i trust you/trust (3).MP4,HOW I TRUST YOU,how can i trust you,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/how can i trust you/trust (4).MP4,HOW I TRUST YOU,how can i trust you,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/how can i trust you/trust (5).MP4,HOW I TRUST YOU,how can i trust you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/how can i trust you/trust.MP4,HOW I TRUST YOU,how can i trust you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/how dare you/dare (2).MP4,HOW DARE YOU,how dare you,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/how dare you/dare (3).MP4,HOW DARE YOU,how dare you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/how dare you/dare (4).MP4,HOW DARE YOU,how dare you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/how dare you/dare (5).MP4,HOW DARE YOU,how dare you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/how dare you/dare.MP4,HOW DARE YOU,how dare you,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/how old are you/how old are you (3).MP4,HOW OLD YOU,how old are you,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/how old are you/how old are you (4).MP4,HOW OLD YOU,how old are you,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/how old are you/how old are you (5).MP4,HOW OLD YOU,how old are you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/how old are you/how old are you (6).MP4,HOW OLD YOU,how old are you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/how old are you/how old are you (7).MP4,HOW OLD YOU,how old are you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am (age)/i am (age) (1).MP4,I (AGE),i am (age),,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am (age)/i am (age) (2).MP4,I (AGE),i am (age),,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am (age)/i am (age) (3).MP4,I (AGE),i am (age),,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am (age)/i am (age) (4).MP4,I (AGE),i am (age),,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am (age)/i am (age) (5).MP4,I (AGE),i am (age),,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am afraid of that/afraid (2).MP4,I AFRAID THAT,i am afraid of that,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am afraid of that/afraid (3).MP4,I AFRAID THAT,i am afraid of that,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am afraid of that/afraid (4).MP4,I AFRAID THAT,i am afraid of that,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am afraid of that/afraid (5).MP4,I AFRAID THAT,i am afraid of that,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am afraid of that/afraid.MP4,I AFRAID THAT,i am afraid of that,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am crying/i am crying (3).MP4,I CRY,i am crying,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am crying/i am crying (4).MP4,I CRY,i am crying,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am crying/i am crying (5).MP4,I CRY,i am crying,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am crying/i am crying (6).MP4,I CRY,i am crying,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am crying/i am crying (7).MP4,I CRY,i am crying,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am feeling bored/bored (2).MP4,I FEELING BORED,i am feeling bored,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am feeling bored/bored (3).MP4,I FEELING BORED,i am feeling bored,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am feeling bored/bored (4).MP4,I FEELING BORED,i am feeling bored,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am feeling bored/bored (5).MP4,I FEELING BORED,i am feeling bored,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am feeling bored/bored.MP4,I FEELING BORED,i am feeling bored,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am feeling cold/cold (2).MP4,I FEELING COLD,i am feeling cold,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am feeling cold/cold (3).MP4,I FEELING COLD,i am feeling cold,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am feeling cold/cold (4).MP4,I FEELING COLD,i am feeling cold,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am feeling cold/cold (5).MP4,I FEELING COLD,i am feeling cold,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am feeling cold/cold.MP4,I FEELING COLD,i am feeling cold,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am fine. thank you sir/fine thank (2).MP4,I FINE. THANK YOU SIR,i am fine. thank you sir,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am fine. thank you sir/fine thank (3).MP4,I FINE. THANK YOU SIR,i am fine. thank you sir,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am fine. thank you sir/fine thank (4).MP4,I FINE. THANK YOU SIR,i am fine. thank you sir,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am fine. thank you sir/fine thank (5).MP4,I FINE. THANK YOU SIR,i am fine. thank you sir,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am fine. thank you sir/fine thank.MP4,I FINE. THANK YOU SIR,i am fine. thank you sir,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am hungry/i am hungry   (3).MP4,I HUNGRY,i am hungry,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am hungry/i am hungry   (4).MP4,I HUNGRY,i am hungry,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am hungry/i am hungry   (5).MP4,I HUNGRY,i am hungry,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am hungry/i am hungry   (6).MP4,I HUNGRY,i am hungry,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am hungry/i am hungry   (7).MP4,I HUNGRY,i am hungry,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am in dilemma what to do/dilemma (2).MP4,I IN DILEMMA WHAT TO DO,i am in dilemma what to do,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am in dilemma what to do/dilemma (3).MP4,I IN DILEMMA WHAT TO DO,i am in dilemma what to do,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am in dilemma what to do/dilemma (4).MP4,I IN DILEMMA WHAT TO DO,i am in dilemma what to do,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am in dilemma what to do/dilemma (5).MP4,I IN DILEMMA WHAT TO DO,i am in dilemma what to do,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am in dilemma what to do/dilemma.MP4,I IN DILEMMA WHAT TO DO,i am in dilemma what to do,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am not really sure/MVI_6546.MP4,I NOT REALLY SURE,i am not really sure,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am not really sure/really sure (2).MP4,I NOT REALLY SURE,i am not really sure,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am not really sure/really sure (3).MP4,I NOT REALLY SURE,i am not really sure,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am not really sure/really sure (4).MP4,I NOT REALLY SURE,i am not really sure,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am not really sure/really sure.MP4,I NOT REALLY SURE,i am not really sure,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am really grateful/MVI_6104.MP4,I REALLY GRATEFUL,i am really grateful,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am really grateful/MVI_6395.MP4,I REALLY GRATEFUL,i am really grateful,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am really grateful/MVI_6539.MP4,I REALLY GRATEFUL,i am really grateful,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am really grateful/MVI_6721.MP4,I REALLY GRATEFUL,i am really grateful,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am really grateful/MVI_6849.MP4,I REALLY GRATEFUL,i am really grateful,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am sitting in the class/sitting (2).MP4,I SITTING IN THE CLASS,i am sitting in the class,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am sitting in the class/sitting (3).MP4,I SITTING IN THE CLASS,i am sitting in the class,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am sitting in the class/sitting (4).MP4,I SITTING IN THE CLASS,i am sitting in the class,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am sitting in the class/sitting (5).MP4,I SITTING IN THE CLASS,i am sitting in the class,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am sitting in the class/sitting.MP4,I SITTING IN THE CLASS,i am sitting in the class,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am so sorry to hear that/sorry hear (2).MP4,I AM SO SORRY TO HEAR THAT,i am so sorry to hear that,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am so sorry to hear that/sorry hear (3).MP4,I AM SO SORRY TO HEAR THAT,i am so sorry to hear that,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am so sorry to hear that/sorry hear (4).MP4,I AM SO SORRY TO HEAR THAT,i am so sorry to hear that,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am so sorry to hear that/sorry hear (5).MP4,I AM SO SORRY TO HEAR THAT,i am so sorry to hear that,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am so sorry to hear that/sorry hear.MP4,I AM SO SORRY TO HEAR THAT,i am so sorry to hear that,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am suffering from fever/fever (2).MP4,I SUFFERING FROM FEVER,i am suffering from fever,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am suffering from fever/fever (3).MP4,I SUFFERING FROM FEVER,i am suffering from fever,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am suffering from fever/fever (4).MP4,I SUFFERING FROM FEVER,i am suffering from fever,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am suffering from fever/fever (5).MP4,I SUFFERING FROM FEVER,i am suffering from fever,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am suffering from fever/fever.MP4,I SUFFERING FROM FEVER,i am suffering from fever,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am tired/tired (2).MP4,I TIRED,i am tired,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am tired/tired (3).MP4,I TIRED,i am tired,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am tired/tired (4).MP4,I TIRED,i am tired,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am tired/tired (5).MP4,I TIRED,i am tired,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am tired/tired.MP4,I TIRED,i am tired,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am very happy/very happy (2).MP4,I VERY HAPPY,i am very happy,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am very happy/very happy (3).MP4,I VERY HAPPY,i am very happy,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am very happy/very happy (4).MP4,I VERY HAPPY,i am very happy,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am very happy/very happy.MP4,I VERY HAPPY,i am very happy,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i can not help you there/MVI_6109.MP4,I NOT HELP YOU THERE,i can not help you there,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i can not help you there/MVI_6399.MP4,I NOT HELP YOU THERE,i can not help you there,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i can not help you there/MVI_6545.MP4,I NOT HELP YOU THERE,i can not help you there,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i can not help you there/MVI_6725.MP4,I NOT HELP YOU THERE,i can not help you there,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i can not help you there/MVI_6854.MP4,I NOT HELP YOU THERE,i can not help you there,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i do not agree/agree (2).MP4,I DONOT AGREE,i do not agree,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i do not agree/agree (3).MP4,I DONOT AGREE,i do not agree,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i do not agree/agree (4).MP4,I DONOT AGREE,i do not agree,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i do not agree/agree (5).MP4,I DONOT AGREE,i do not agree,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i do not agree/agree.MP4,I DONOT AGREE,i do not agree,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i do not like it/hate (2).MP4,I DO NOT LIKE IT,i do not like it,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i do not like it/hate (3).MP4,I DO NOT LIKE IT,i do not like it,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i do not like it/hate (4).MP4,I DO NOT LIKE IT,i do not like it,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i do not like it/hate it.MP4,I DO NOT LIKE IT,i do not like it,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i do not like it/hate.MP4,I DO NOT LIKE IT,i do not like it,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i do not mean it/mean (2).MP4,I DO NOT MEAN IT,i do not mean it,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i do not mean it/mean (3).MP4,I DO NOT MEAN IT,i do not mean it,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i do not mean it/mean (4).MP4,I DO NOT MEAN IT,i do not mean it,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i do not mean it/mean (5).MP4,I DO NOT MEAN IT,i do not mean it,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i do not mean it/mean.MP4,I DO NOT MEAN IT,i do not mean it,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i dont agree/MVI_6494.MP4,I DONT AGREE,i dont agree,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i enjoyed a lot/enjoy (2).MP4,I ENJOYED A LOT,i enjoyed a lot,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i enjoyed a lot/enjoy.MP4,I ENJOYED A LOT,i enjoyed a lot,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i enjoyed a lot/enjoyed (2).MP4,I ENJOYED A LOT,i enjoyed a lot,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i enjoyed a lot/enjoyed (3).MP4,I ENJOYED A LOT,i enjoyed a lot,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i enjoyed a lot/enjoyed (4).MP4,I ENJOYED A LOT,i enjoyed a lot,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i enjoyed a lot/enjoyed.MP4,I ENJOYED A LOT,i enjoyed a lot,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i got hurt/got hurt (2).MP4,I GOT HURT,i got hurt,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i got hurt/got hurt (3).MP4,I GOT HURT,i got hurt,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i got hurt/got hurt (4).MP4,I GOT HURT,i got hurt,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i got hurt/got hurt (5).MP4,I GOT HURT,i got hurt,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i got hurt/got hurt.MP4,I GOT HURT,i got hurt,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i like you i love you/love.MP4,I LIKE YOU I LOVE YOU,i like you i love you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i like you i love you/MVI_6207.MP4,I LIKE YOU I LOVE YOU,i like you i love you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i like you i love you/MVI_6505.MP4,I LIKE YOU I LOVE YOU,i like you i love you,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i like you i love you/MVI_6682.MP4,I LIKE YOU I LOVE YOU,i like you i love you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i like you i love you/MVI_6814.MP4,I LIKE YOU I LOVE YOU,i like you i love you,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i like you i love you/MVI_6956.MP4,I LIKE YOU I LOVE YOU,i like you i love you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i need water/i need water 3.MP4,I NEED WATER,i need water,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i need water/i need water 4.MP4,I NEED WATER,i need water,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i need water/i need water 5.MP4,I NEED WATER,i need water,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i need water/i need water 6.MP4,I NEED WATER,i need water,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i need water/i need water 7.MP4,I NEED WATER,i need water,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i promise/promise (2).MP4,I PROMISE,i promise,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i promise/promise (3).MP4,I PROMISE,i promise,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i promise/promise (4).MP4,I PROMISE,i promise,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i promise/promise (5).MP4,I PROMISE,i promise,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i promise/promise.MP4,I PROMISE,i promise,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i really appreciate it/i really appreciate it (3).MP4,I REALLY APPRECIATE IT,i really appreciate it,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i really appreciate it/i really appreciate it (4).MP4,I REALLY APPRECIATE IT,i really appreciate it,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i really appreciate it/i really appreciate it (5).MP4,I REALLY APPRECIATE IT,i really appreciate it,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i really appreciate it/i really appreciate it (6).MP4,I REALLY APPRECIATE IT,i really appreciate it,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i really appreciate it/i really appreciate it (7).MP4,I REALLY APPRECIATE IT,i really appreciate it,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i somehow got to know about it/somehow (2).MP4,I SOMEHOW GOT KNOW ABOUT IT,i somehow got to know about it,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i somehow got to know about it/somehow (3).MP4,I SOMEHOW GOT KNOW ABOUT IT,i somehow got to know about it,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i somehow got to know about it/somehow (4).MP4,I SOMEHOW GOT KNOW ABOUT IT,i somehow got to know about it,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i somehow got to know about it/somehow (5).MP4,I SOMEHOW GOT KNOW ABOUT IT,i somehow got to know about it,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i somehow got to know about it/somehow.MP4,I SOMEHOW GOT KNOW ABOUT IT,i somehow got to know about it,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i was stopped by some one/MVI_6504.MP4,I STOPPED BY SOMEONE,i was stopped by some one,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i was stopped by some one/MVI_6955.MP4,I STOPPED BY SOMEONE,i was stopped by some one,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i was stopped by some one/stopped (2).MP4,I STOPPED BY SOMEONE,i was stopped by some one,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i was stopped by some one/stopped (3).MP4,I STOPPED BY SOMEONE,i was stopped by some one,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/i was stopped by some one/stopped.MP4,I STOPPED BY SOMEONE,i was stopped by some one,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/it does not make any difference to me/difference (2).MP4,IT DO NOT MAKE ANY DIFFERENCE TO ME,it does not make any difference to me,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/it does not make any difference to me/difference (3).MP4,IT DO NOT MAKE ANY DIFFERENCE TO ME,it does not make any difference to me,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/it does not make any difference to me/difference (4).MP4,IT DO NOT MAKE ANY DIFFERENCE TO ME,it does not make any difference to me,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/it does not make any difference to me/difference (5).MP4,IT DO NOT MAKE ANY DIFFERENCE TO ME,it does not make any difference to me,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/it does not make any difference to me/difference.MP4,IT DO NOT MAKE ANY DIFFERENCE TO ME,it does not make any difference to me,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/it was nice chatting with you/MVI_6107.MP4,IT NICE CHAT WITH YOU,it was nice chatting with you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/it was nice chatting with you/MVI_6398.MP4,IT NICE CHAT WITH YOU,it was nice chatting with you,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/it was nice chatting with you/MVI_6542.MP4,IT NICE CHAT WITH YOU,it was nice chatting with you,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/it was nice chatting with you/MVI_6724.MP4,IT NICE CHAT WITH YOU,it was nice chatting with you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/it was nice chatting with you/MVI_6853.MP4,IT NICE CHAT WITH YOU,it was nice chatting with you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/let him take time/time (2).MP4,LET HIM TAKE TIME,let him take time,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/let him take time/time (3).MP4,LET HIM TAKE TIME,let him take time,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/let him take time/time (4).MP4,LET HIM TAKE TIME,let him take time,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/let him take time/time (5).MP4,LET HIM TAKE TIME,let him take time,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/let him take time/time.MP4,LET HIM TAKE TIME,let him take time,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/my name is xxxxxxxx/my name is xxxxxxxx (1).MP4,MY NAME XXXXXXXX,my name is xxxxxxxx,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/my name is xxxxxxxx/my name is xxxxxxxx (2).MP4,MY NAME XXXXXXXX,my name is xxxxxxxx,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/my name is xxxxxxxx/my name is xxxxxxxx (3).MP4,MY NAME XXXXXXXX,my name is xxxxxxxx,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/my name is xxxxxxxx/my name is xxxxxxxx (4).MP4,MY NAME XXXXXXXX,my name is xxxxxxxx,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/my name is xxxxxxxx/my name is xxxxxxxx (5).MP4,MY NAME XXXXXXXX,my name is xxxxxxxx,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/nice to meet you/nice to meet you (1).MP4,NICE MEET YOU,nice to meet you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/nice to meet you/nice to meet you (3).MP4,NICE MEET YOU,nice to meet you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/nice to meet you/nice to meet you (4).MP4,NICE MEET YOU,nice to meet you,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/nice to meet you/nice to meet you (5).MP4,NICE MEET YOU,nice to meet you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/nice to meet you/nice to meet you (6).MP4,NICE MEET YOU,nice to meet you,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/No need to worry dont worry/MVI_6496.MP4,NO NEED WORRY DONT WORRY,No need to worry dont worry,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/now onwards he will never hurt you/never hurt (2).MP4,NOW ONWARDS HE NEVER HURT YOU,now onwards he will never hurt you,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/now onwards he will never hurt you/never hurt (3).MP4,NOW ONWARDS HE NEVER HURT YOU,now onwards he will never hurt you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/now onwards he will never hurt you/never hurt (4).MP4,NOW ONWARDS HE NEVER HURT YOU,now onwards he will never hurt you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/now onwards he will never hurt you/never hurt (5).MP4,NOW ONWARDS HE NEVER HURT YOU,now onwards he will never hurt you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/now onwards he will never hurt you/never hurt.MP4,NOW ONWARDS HE NEVER HURT YOU,now onwards he will never hurt you,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/pour some more water into the glass/pour (2).MP4,POUR SOME MORE WATER INTO THE GLASS,pour some more water into the glass,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/pour some more water into the glass/pour (3).MP4,POUR SOME MORE WATER INTO THE GLASS,pour some more water into the glass,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/pour some more water into the glass/pour (4).MP4,POUR SOME MORE WATER INTO THE GLASS,pour some more water into the glass,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/pour some more water into the glass/pour (5).MP4,POUR SOME MORE WATER INTO THE GLASS,pour some more water into the glass,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/pour some more water into the glass/pour.MP4,POUR SOME MORE WATER INTO THE GLASS,pour some more water into the glass,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/prepare the bed/bed (2).MP4,PREPARE BED,prepare the bed,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/prepare the bed/bed (3).MP4,PREPARE BED,prepare the bed,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/prepare the bed/bed (4).MP4,PREPARE BED,prepare the bed,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/prepare the bed/bed (5).MP4,PREPARE BED,prepare the bed,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/prepare the bed/bed.MP4,PREPARE BED,prepare the bed,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/serve the food/serve (2).MP4,SERVE FOOD,serve the food,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/serve the food/serve (3).MP4,SERVE FOOD,serve the food,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/serve the food/serve (4).MP4,SERVE FOOD,serve the food,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/serve the food/serve (5).MP4,SERVE FOOD,serve the food,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/serve the food/serve 1.MP4,SERVE FOOD,serve the food,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/serve the food/serve food.MP4,SERVE FOOD,serve the food,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/serve the food/serve.MP4,SERVE FOOD,serve the food,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/shall we go outside/MVI_6498.MP4,WE GO OUTSIDE,shall we go outside,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/shall we go outside/outside (2).MP4,WE GO OUTSIDE,shall we go outside,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/shall we go outside/outside (3).MP4,WE GO OUTSIDE,shall we go outside,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/shall we go outside/outside (4).MP4,WE GO OUTSIDE,shall we go outside,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/shall we go outside/outside.MP4,WE GO OUTSIDE,shall we go outside,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/speak softly/softly (2).MP4,SPEAK SOFTLY,speak softly,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/speak softly/softly (3).MP4,SPEAK SOFTLY,speak softly,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/speak softly/softly (4).MP4,SPEAK SOFTLY,speak softly,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/speak softly/softly (5).MP4,SPEAK SOFTLY,speak softly,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/speak softly/softly 1.MP4,SPEAK SOFTLY,speak softly,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/speak softly/softly.MP4,SPEAK SOFTLY,speak softly,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/take care of yourself/Take care (2).MP4,TAKE CARE OF YOURSELF,take care of yourself,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/take care of yourself/take care (3).MP4,TAKE CARE OF YOURSELF,take care of yourself,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/take care of yourself/take care (4).MP4,TAKE CARE OF YOURSELF,take care of yourself,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/take care of yourself/take care (5).MP4,TAKE CARE OF YOURSELF,take care of yourself,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/take care of yourself/take care.MP4,TAKE CARE OF YOURSELF,take care of yourself,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/tell me truth/truth (2).MP4,TELL ME TRUTH,tell me truth,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/tell me truth/truth (3).MP4,TELL ME TRUTH,tell me truth,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/tell me truth/truth (4).MP4,TELL ME TRUTH,tell me truth,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/tell me truth/truth.MP4,TELL ME TRUTH,tell me truth,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/thank you so much/thank you so much (1).MP4,THANK YOU SO MUCH,thank you so much,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/thank you so much/thank you so much (3).MP4,THANK YOU SO MUCH,thank you so much,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/thank you so much/thank you so much (4).MP4,THANK YOU SO MUCH,thank you so much,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/thank you so much/thank you so much (5).MP4,THANK YOU SO MUCH,thank you so much,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/thank you so much/thank you so much (6).MP4,THANK YOU SO MUCH,thank you so much,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/that is so kind of you/MVI_6106.MP4,THAT KIND YOU,that is so kind of you,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/that is so kind of you/MVI_6396.MP4,THAT KIND YOU,that is so kind of you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/that is so kind of you/MVI_6540.MP4,THAT KIND YOU,that is so kind of you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/that is so kind of you/MVI_6722.MP4,THAT KIND YOU,that is so kind of you,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/that is so kind of you/MVI_6850.MP4,THAT KIND YOU,that is so kind of you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/This place is beautiful/beautiful (2).MP4,THIS PLACE BEAUTIFUL,This place is beautiful,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/This place is beautiful/beautiful (3).MP4,THIS PLACE BEAUTIFUL,This place is beautiful,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/This place is beautiful/beautiful (4).MP4,THIS PLACE BEAUTIFUL,This place is beautiful,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/This place is beautiful/beautiful.MP4,THIS PLACE BEAUTIFUL,This place is beautiful,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/This place is beautiful/MVI_6502.MP4,THIS PLACE BEAUTIFUL,This place is beautiful,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/try to understand/understand (2).MP4,TRY TO UNDERSTAND,try to understand,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/try to understand/understand (3).MP4,TRY TO UNDERSTAND,try to understand,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/try to understand/understand (4).MP4,TRY TO UNDERSTAND,try to understand,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/try to understand/understand (5).MP4,TRY TO UNDERSTAND,try to understand,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/try to understand/understand.MP4,TRY TO UNDERSTAND,try to understand,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/turn on light turn off light/turn on (2).MP4,TURN ON LIGHT TURN OFF LIGHT,turn on light turn off light,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/turn on light turn off light/turn on (3).MP4,TURN ON LIGHT TURN OFF LIGHT,turn on light turn off light,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/turn on light turn off light/turn on (4).MP4,TURN ON LIGHT TURN OFF LIGHT,turn on light turn off light,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/turn on light turn off light/turn on (5).MP4,TURN ON LIGHT TURN OFF LIGHT,turn on light turn off light,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/turn on light turn off light/turn on.MP4,TURN ON LIGHT TURN OFF LIGHT,turn on light turn off light,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/we are all with you/all.MP4,WE ALL WITH YOU,we are all with you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/we are all with you/MVI_6208.MP4,WE ALL WITH YOU,we are all with you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/we are all with you/MVI_6506.MP4,WE ALL WITH YOU,we are all with you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/we are all with you/MVI_6684.MP4,WE ALL WITH YOU,we are all with you,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/we are all with you/MVI_6957.MP4,WE ALL WITH YOU,we are all with you,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/wear the shirt/shirt (2).MP4,WEAR SHIRT,wear the shirt,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/wear the shirt/shirt (3).MP4,WEAR SHIRT,wear the shirt,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/wear the shirt/shirt (4).MP4,WEAR SHIRT,wear the shirt,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/wear the shirt/shirt (5).MP4,WEAR SHIRT,wear the shirt,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/wear the shirt/shirt.MP4,WEAR SHIRT,wear the shirt,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what are you doing/what are you doing (1).MP4,WHAT YOU DO,what are you doing,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what are you doing/what are you doing (3).MP4,WHAT YOU DO,what are you doing,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what are you doing/what are you doing (4).MP4,WHAT YOU DO,what are you doing,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what are you doing/what are you doing (5).MP4,WHAT YOU DO,what are you doing,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what are you doing/what are you doing (6).MP4,WHAT YOU DO,what are you doing,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what did you tell him/MVI_6497.MP4,WHAT YOU TELL HIM,what did you tell him,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what did you tell him/tell him (2).MP4,WHAT YOU TELL HIM,what did you tell him,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what did you tell him/tell him (3).MP4,WHAT YOU TELL HIM,what did you tell him,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what did you tell him/tell him (4).MP4,WHAT YOU TELL HIM,what did you tell him,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what did you tell him/tell him.MP4,WHAT YOU TELL HIM,what did you tell him,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what do you do/what do you do (1).MP4,WHAT YOU DO,what do you do,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what do you do/what do you do (3).MP4,WHAT YOU DO,what do you do,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what do you do/what do you do (4).MP4,WHAT YOU DO,what do you do,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what do you do/what do you do (5).MP4,WHAT YOU DO,what do you do,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what do you think/what do you think (1).MP4,WHAT DO YOU THINK,what do you think,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what do you think/what do you think (3).MP4,WHAT DO YOU THINK,what do you think,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what do you think/what do you think (4).MP4,WHAT DO YOU THINK,what do you think,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what do you think/what do you think (5).MP4,WHAT DO YOU THINK,what do you think,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what do you think/what do you think (6).MP4,WHAT DO YOU THINK,what do you think,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what do you want to become/become (2).MP4,WHAT DO YOU WANT BECOME,what do you want to become,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what do you want to become/become (3).MP4,WHAT DO YOU WANT BECOME,what do you want to become,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what do you want to become/become (4).MP4,WHAT DO YOU WANT BECOME,what do you want to become,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what do you want to become/become (5).MP4,WHAT DO YOU WANT BECOME,what do you want to become,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what do you want to become/become.MP4,WHAT DO YOU WANT BECOME,what do you want to become,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what happened/happen.MP4,WHAT HAPPENED,what happened,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what happened/happened (2).MP4,WHAT HAPPENED,what happened,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what happened/happened (3).MP4,WHAT HAPPENED,what happened,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what happened/happened.MP4,WHAT HAPPENED,what happened,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what happened/MVI_6495.MP4,WHAT HAPPENED,what happened,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what have you planned for your career/MVI_6499.MP4,WHAT HAVE YOU PLAN YOUR CAREER,what have you planned for your career,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what is your phone number/what is your phone number (1).MP4,WHAT YOUR PHONE NUMBER,what is your phone number,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what is your phone number/what is your phone number (3).MP4,WHAT YOUR PHONE NUMBER,what is your phone number,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what is your phone number/what is your phone number (4).MP4,WHAT YOUR PHONE NUMBER,what is your phone number,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what is your phone number/what is your phone number (5).MP4,WHAT YOUR PHONE NUMBER,what is your phone number,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what is your phone number/what is your phone number (6).MP4,WHAT YOUR PHONE NUMBER,what is your phone number,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what you want/what you want (1).MP4,WHAT YOU WANT,what you want,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what you want/what you want (3).MP4,WHAT YOU WANT,what you want,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what you want/what you want (4).MP4,WHAT YOU WANT,what you want,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what you want/what you want (5).MP4,WHAT YOU WANT,what you want,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/what you want/what you want (6).MP4,WHAT YOU WANT,what you want,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/when will the train leave/leave (2).MP4,WHEN TRAIN LEAVE,when will the train leave,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/when will the train leave/leave (3).MP4,WHEN TRAIN LEAVE,when will the train leave,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/when will the train leave/leave (4).MP4,WHEN TRAIN LEAVE,when will the train leave,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/when will the train leave/leave (5).MP4,WHEN TRAIN LEAVE,when will the train leave,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/when will the train leave/leave.MP4,WHEN TRAIN LEAVE,when will the train leave,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/where are you from/where are you from (1).MP4,WHERE YOU FROM,where are you from,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/where are you from/where are you from (3).MP4,WHERE YOU FROM,where are you from,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/where are you from/where are you from (4).MP4,WHERE YOU FROM,where are you from,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/where are you from/where are you from (5).MP4,WHERE YOU FROM,where are you from,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/who are you/who are you (1).MP4,WHO YOU,who are you,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/who are you/who are you (3).MP4,WHO YOU,who are you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/who are you/who are you (4).MP4,WHO YOU,who are you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/who are you/who are you (5).MP4,WHO YOU,who are you,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/who are you/who are you (6).MP4,WHO YOU,who are you,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/why are you angry/angry (2).MP4,WHY YOU ANGRY,why are you angry,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/why are you angry/angry (3).MP4,WHY YOU ANGRY,why are you angry,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/why are you angry/angry (4).MP4,WHY YOU ANGRY,why are you angry,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/why are you angry/angry (5).MP4,WHY YOU ANGRY,why are you angry,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/why are you angry/angry.MP4,WHY YOU ANGRY,why are you angry,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/why are you crying/crying (2).MP4,WHY YOU CRY,why are you crying,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/why are you crying/crying (3).MP4,WHY YOU CRY,why are you crying,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/why are you crying/crying (4).MP4,WHY YOU CRY,why are you crying,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/why are you crying/crying (5).MP4,WHY YOU CRY,why are you crying,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/why are you crying/crying.MP4,WHY YOU CRY,why are you crying,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/why are you disappointed/disappointed (2).MP4,WHY YOU DISAPPOINTED,why are you disappointed,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/why are you disappointed/disappointed (3).MP4,WHY YOU DISAPPOINTED,why are you disappointed,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/why are you disappointed/disappointed (4).MP4,WHY YOU DISAPPOINTED,why are you disappointed,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/why are you disappointed/disappointed (5).MP4,WHY YOU DISAPPOINTED,why are you disappointed,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/why are you disappointed/disappointed.MP4,WHY YOU DISAPPOINTED,why are you disappointed,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are bad/bad (2).MP4,YOU BAD,you are bad,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are bad/bad (3).MP4,YOU BAD,you are bad,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are bad/bad (4).MP4,YOU BAD,you are bad,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are bad/bad (5).MP4,YOU BAD,you are bad,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are bad/bad 1.MP4,YOU BAD,you are bad,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are bad/bad.MP4,YOU BAD,you are bad,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are good/good (2).MP4,YOU GOOD,you are good,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are good/good (3).MP4,YOU GOOD,you are good,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are good/good (4).MP4,YOU GOOD,you are good,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are good/good (5).MP4,YOU GOOD,you are good,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are good/good.MP4,YOU GOOD,you are good,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are welcome/welcome (2).MP4,YOU WELCOME,you are welcome,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are welcome/welcome (3).MP4,YOU WELCOME,you are welcome,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are welcome/welcome (4).MP4,YOU WELCOME,you are welcome,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are welcome/welcome (5).MP4,YOU WELCOME,you are welcome,,val
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are welcome/welcome.MP4,YOU WELCOME,you are welcome,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you can do it/can do (2).MP4,YOU DO IT,you can do it,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you can do it/can do (3).MP4,YOU DO IT,you can do it,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you can do it/can do (4).MP4,YOU DO IT,you can do it,,test
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you can do it/can do (5).MP4,YOU DO IT,you can do it,,train
+data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you can do it/can do.MP4,YOU DO IT,you can do it,,val
+"data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you do anything, i do not care/care.MP4","YOU DO ANYTHING, I DO NOT CARE","you do anything, i do not care",,test
+"data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you do anything, i do not care/donotcare.MP4","YOU DO ANYTHING, I DO NOT CARE","you do anything, i do not care",,train
+"data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you do anything, i do not care/dont care (2).MP4","YOU DO ANYTHING, I DO NOT CARE","you do anything, i do not care",,train
+"data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you do anything, i do not care/dont care.MP4","YOU DO ANYTHING, I DO NOT CARE","you do anything, i do not care",,val
+"data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you need a medicine, take this one/medicine (2).MP4","YOU NEED A MEDICINE, TAKE THIS ONE","you need a medicine, take this one",,test
+"data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you need a medicine, take this one/medicine (3).MP4","YOU NEED A MEDICINE, TAKE THIS ONE","you need a medicine, take this one",,train
+"data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you need a medicine, take this one/medicine (4).MP4","YOU NEED A MEDICINE, TAKE THIS ONE","you need a medicine, take this one",,train
+"data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you need a medicine, take this one/medicine (5).MP4","YOU NEED A MEDICINE, TAKE THIS ONE","you need a medicine, take this one",,val
+"data/ISL_CSLRT_Corpus/Videos_Sentence_Level/you need a medicine, take this one/medicine.MP4","YOU NEED A MEDICINE, TAKE THIS ONE","you need a medicine, take this one",,train

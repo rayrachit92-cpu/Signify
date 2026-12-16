@@ -1,0 +1,63 @@
+{
+  "dataset_name": "ISL-CSLRT Frame-Based Dataset",
+  "output_npz": "backend/data/frame_sequences_v1.npz",
+  "output_vocab": "backend/data/frame_vocab_v1.json",
+  "output_manifest": "backend/data/frame_manifest_v1.csv",
+  "npz_shape": [
+    662,
+    147,
+    126
+  ],
+  "vocabulary_size": 164,
+  "corpus_stats": {
+    "total_annotation_rows": 18863,
+    "resolved_image_files": 18863,
+    "missing_files": 0,
+    "duplicate_paths": 0,
+    "total_sequence_groups": 663,
+    "unique_frame_sentences": 97,
+    "matched_sentences_count": 97,
+    "unmatched_sentences_count": 0,
+    "unmatched_sentences": [],
+    "gloss_sentences_total": 101,
+    "applied_aliases": [
+      [
+        "which collegeschool are you from",
+        "which college school are you from"
+      ]
+    ],
+    "applied_typo_corrections": [
+      [
+        "CONGRATULATIIONS",
+        "CONGRATULATIONS"
+      ]
+    ]
+  },
+  "processing_metrics": {
+    "sequences_processed": 663,
+    "total_frames_processed": 18863,
+    "unreadable_images": 0,
+    "zero_hand_frames": 5615,
+    "zero_hand_rate": 0.29767269257276147,
+    "elapsed_seconds": 535.7147312164307
+  },
+  "quality_checks": {
+    "empty_sequences": 0,
+    "short_sequences": 1,
+    "ctc_risk_sequences": 5,
+    "nan_in_features": 0,
+    "inf_in_features": 0,
+    "invalid_dimension": 0,
+    "zero_hand_only_sequences": 1,
+    "unknown_vocab_tokens": 0,
+    "split_leakage_detected": false,
+    "train_samples": 533,
+    "val_samples": 69,
+    "test_samples": 61
+  },
+  "split_summary": {
+    "train": 532,
+    "val": 69,
+    "test": 61
+  }
+}

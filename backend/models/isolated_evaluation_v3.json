@@ -1,0 +1,48 @@
+{
+  "model_key": "isolated_v3",
+  "model_type": "IsolatedGeometricClassifier (Scaled 126d + Geometric Cosine Head v3)",
+  "num_classes": 113,
+  "input_features": 126,
+  "feature_config": {
+    "name": "hand_126_scaled_v2",
+    "feature_dim": 126,
+    "hand_dim": 126,
+    "pose_dim": 0,
+    "face_dim": 0,
+    "wrist_relative": true,
+    "scale_normalize": true,
+    "canonical_handedness": true,
+    "version": "2.0"
+  },
+  "best_epoch": 44,
+  "best_val_accuracy": 36.64,
+  "test_top1_accuracy": 30.77,
+  "test_top3_accuracy": 50.3,
+  "macro_precision": 16.53,
+  "macro_recall": 23.84,
+  "macro_f1": 17.91,
+  "distinct_classes_predicted": 74,
+  "top_5_predicted": [
+    [
+      "I",
+      17
+    ],
+    [
+      "YOU",
+      12
+    ],
+    [
+      "DON'T CARE",
+      7
+    ],
+    [
+      "THANK",
+      7
+    ],
+    [
+      "THAT",
+      5
+    ]
+  ],
+  "total_test_samples": 169
+}

@@ -1,0 +1,163 @@
+{
+  "evaluated_at": "2026-12-16T14:37:29+0530",
+  "models": {
+    "alphabet_v1": {
+      "test_samples": 1186,
+      "top1_accuracy_pct": 76.14,
+      "macro_f1_pct": 76.17
+    },
+    "fingerspelling_v1": {
+      "total_samples": 192,
+      "word_exact_match_pct": 10.94,
+      "character_error_rate_pct": 26.21,
+      "mean_char_edit_distance": 2.71,
+      "total_char_errors": 521,
+      "total_ref_chars": 1988,
+      "distinct_chars_predicted": 25,
+      "top_10_predicted_chars": [
+        [
+          "A",
+          372
+        ],
+        [
+          "R",
+          161
+        ],
+        [
+          "I",
+          153
+        ],
+        [
+          "N",
+          150
+        ],
+        [
+          "S",
+          124
+        ],
+        [
+          "L",
+          124
+        ],
+        [
+          "H",
+          122
+        ],
+        [
+          "E",
+          106
+        ],
+        [
+          "D",
+          76
+        ],
+        [
+          "M",
+          75
+        ]
+      ],
+      "samples_preview": [
+        {
+          "expected": "NURSULTAN",
+          "predicted": "INURSUTAN"
+        },
+        {
+          "expected": "VINESHPHOGAT",
+          "predicted": "VINESHPHGAT"
+        },
+        {
+          "expected": "BAJRANGPUNIA",
+          "predicted": "BAERANGAKPOUNLA"
+        },
+        {
+          "expected": "RAVIKUMARDAHIYA",
+          "predicted": "RAVIJAMNALARUIDAHYA"
+        },
+        {
+          "expected": "VIDISHABALIYAN",
+          "predicted": "VIDHABALIYAN"
+        },
+        {
+          "expected": "DEEPAMALIK",
+          "predicted": "DEPAMALIJE"
+        },
+        {
+          "expected": "ANUSHKASHETTY",
+          "predicted": "ASHKASHETY"
+        },
+        {
+          "expected": "BILLA",
+          "predicted": "BILA"
+        }
+      ]
+    },
+    "isolated_v1": {
+      "test_samples": 169,
+      "top1_accuracy_pct": 26.04,
+      "top3_accuracy_pct": 44.38,
+      "macro_f1_pct": 15.26
+    },
+    "isolated_v2": {
+      "test_samples": 169,
+      "top1_accuracy_pct": 30.77,
+      "top3_accuracy_pct": 47.93,
+      "macro_f1_pct": 19.44
+    },
+    "isolated_v3": {
+      "test_samples": 169,
+      "top1_accuracy_pct": 30.77,
+      "top3_accuracy_pct": 50.3,
+      "macro_f1_pct": 17.91
+    },
+    "continuous_v1": {
+      "exact_match_pct": 0.0,
+      "exact_matches": 0,
+      "total_samples": 61,
+      "word_error_rate_pct": 100.0,
+      "total_word_errors": 190,
+      "total_reference_tokens": 190,
+      "distinct_tokens_predicted": 0,
+      "top_5_predictions": []
+    },
+    "continuous_v2": {
+      "exact_match_pct": 2.15,
+      "exact_matches": 2,
+      "total_samples": 93,
+      "word_error_rate_pct": 92.12,
+      "total_word_errors": 304,
+      "total_reference_tokens": 330,
+      "distinct_tokens_predicted": 64,
+      "top_5_predictions": [
+        [
+          "YOU",
+          46
+        ],
+        [
+          "I",
+          21
+        ],
+        [
+          "ME",
+          10
+        ],
+        [
+          "IT",
+          10
+        ],
+        [
+          "REPEAT",
+          8
+        ]
+      ]
+    }
+  },
+  "registry_keys": [
+    "alphabet_v1",
+    "continuous_v1",
+    "continuous_v2",
+    "fingerspelling_v1",
+    "isolated_v1",
+    "isolated_v2",
+    "isolated_v3"
+  ]
+}

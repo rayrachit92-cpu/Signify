@@ -1,0 +1,24 @@
+{
+  "started_at": "2026-12-16T13:18:17+0530",
+  "datasets": {
+    "isl_fingerspelling": {
+      "dataset_key": "isl_fingerspelling",
+      "dataset_name": "ISL Fingerspelling Dataset (IIIT-H / Kirandevraj)",
+      "download_source": "https://huggingface.co/datasets/kirandevraj/ISL-Fingerspelling",
+      "licence": "CC-BY-NC-4.0",
+      "dataset_type": "continuous_fingerspelling",
+      "download_status": "partial",
+      "extracted_status": "extracted",
+      "preprocessing_status": "pending",
+      "number_of_files": 1562,
+      "number_of_labels": 1163,
+      "number_of_images": 0,
+      "number_of_videos": 499,
+      "local_path": "/Users/rachitray/Downloads/SignBridge_AI_ISL_Dataset_Project/datasets/extracted/isl_fingerspelling",
+      "notes": "HuggingFace snapshot: 499 video clips, 1163 unique words/entries.",
+      "last_updated": "2026-12-16T13:18:18+0530",
+      "sha256": ""
+    }
+  },
+  "finished_at": "2026-12-16T13:18:18+0530"
+}

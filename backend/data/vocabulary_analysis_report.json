@@ -1,0 +1,296 @@
+{
+  "baseline_dataset_audit": {
+    "dataset_path": "backend/data/isl_ctc.npz",
+    "total_samples": 487,
+    "feature_dim": 126,
+    "max_time_steps": 180,
+    "input_lengths": {
+      "min": 51,
+      "max": 180,
+      "mean": 105.16,
+      "std": 24.35
+    },
+    "target_lengths": {
+      "min": 1,
+      "max": 8,
+      "mean": 3.54
+    },
+    "splits_distribution": {
+      "train": 293,
+      "test": 97,
+      "val": 97
+    },
+    "vocabulary_size": 167,
+    "total_target_tokens": 1722,
+    "tokens_per_gloss": {
+      "min": 1,
+      "max": 197,
+      "mean": 10.31,
+      "median": 5.0,
+      "gini_imbalance": 0.4811
+    },
+    "singletons_count": 4,
+    "singletons_list": [
+      "NO",
+      "HAVE",
+      "PLAN",
+      "CAREER"
+    ],
+    "rare_le3_count": 5,
+    "rare_le5_count": 106,
+    "train_split": {
+      "total_samples": 293,
+      "total_tokens": 1036,
+      "unseen_glosses_count": 0,
+      "unseen_glosses": [],
+      "glosses_le2_count": 15,
+      "gini_imbalance": 0.4827
+    },
+    "top_10_most_frequent": [
+      {
+        "gloss": "YOU",
+        "count": 197,
+        "pct": 11.44
+      },
+      {
+        "gloss": "I",
+        "count": 163,
+        "pct": 9.47
+      },
+      {
+        "gloss": "DO",
+        "count": 77,
+        "pct": 4.47
+      },
+      {
+        "gloss": "WHAT",
+        "count": 45,
+        "pct": 2.61
+      },
+      {
+        "gloss": "NOT",
+        "count": 44,
+        "pct": 2.56
+      },
+      {
+        "gloss": "IT",
+        "count": 40,
+        "pct": 2.32
+      },
+      {
+        "gloss": "ME",
+        "count": 34,
+        "pct": 1.97
+      },
+      {
+        "gloss": "HE",
+        "count": 29,
+        "pct": 1.68
+      },
+      {
+        "gloss": "HOW",
+        "count": 29,
+        "pct": 1.68
+      },
+      {
+        "gloss": "HELP",
+        "count": 21,
+        "pct": 1.22
+      }
+    ],
+    "top_10_least_frequent": [
+      {
+        "gloss": "CAREER",
+        "count": 1,
+        "pct": 0.06
+      },
+      {
+        "gloss": "PLAN",
+        "count": 1,
+        "pct": 0.06
+      },
+      {
+        "gloss": "HAVE",
+        "count": 1,
+        "pct": 0.06
+      },
+      {
+        "gloss": "NO",
+        "count": 1,
+        "pct": 0.06
+      },
+      {
+        "gloss": "DONT",
+        "count": 2,
+        "pct": 0.12
+      },
+      {
+        "gloss": "ANYTHING,",
+        "count": 4,
+        "pct": 0.23
+      },
+      {
+        "gloss": "WHERE",
+        "count": 4,
+        "pct": 0.23
+      },
+      {
+        "gloss": "TRUTH",
+        "count": 4,
+        "pct": 0.23
+      },
+      {
+        "gloss": "HAPPY",
+        "count": 4,
+        "pct": 0.23
+      },
+      {
+        "gloss": "VERY",
+        "count": 4,
+        "pct": 0.23
+      }
+    ]
+  },
+  "raw_corpus_audit": {
+    "corpus_dir": "backend/data/ISL_CSLRT_Corpus",
+    "gloss_csv": {
+      "total_sentences": 101,
+      "total_tokens": 362,
+      "unique_glosses": 170,
+      "top_10_glosses": [
+        {
+          "gloss": "YOU",
+          "count": 41,
+          "pct": 11.33
+        },
+        {
+          "gloss": "I",
+          "count": 33,
+          "pct": 9.12
+        },
+        {
+          "gloss": "DO",
+          "count": 16,
+          "pct": 4.42
+        },
+        {
+          "gloss": "WHAT",
+          "count": 10,
+          "pct": 2.76
+        },
+        {
+          "gloss": "NOT",
+          "count": 9,
+          "pct": 2.49
+        },
+        {
+          "gloss": "IT",
+          "count": 8,
+          "pct": 2.21
+        },
+        {
+          "gloss": "ME",
+          "count": 7,
+          "pct": 1.93
+        },
+        {
+          "gloss": "HE",
+          "count": 6,
+          "pct": 1.66
+        },
+        {
+          "gloss": "HOW",
+          "count": 6,
+          "pct": 1.66
+        },
+        {
+          "gloss": "HELP",
+          "count": 4,
+          "pct": 1.1
+        }
+      ],
+      "singletons_count": 116
+    },
+    "sentence_frames": {
+      "total_frame_rows": 18863,
+      "unique_sentences": 97,
+      "total_sequence_groups": 663,
+      "average_frames_per_group": 28.45
+    },
+    "word_level_frames": {
+      "total_categories": 131,
+      "total_images": 1036,
+      "empty_categories": [
+        "ONWARDS",
+        "New folder",
+        "NEED",
+        "NEVER",
+        "THIS ONE",
+        "SOME MORE",
+        "GOT",
+        "GLASS",
+        "ANY",
+        "VERY",
+        "NOW",
+        "MAKE",
+        "LIGHT",
+        "KNOW",
+        "PLANNED",
+        "THERE",
+        "WHEN"
+      ],
+      "top_10_categories": [
+        {
+          "category": "YOU",
+          "count": 110,
+          "pct": 10.62
+        },
+        {
+          "category": "I_ME_MINE_MY",
+          "count": 97,
+          "pct": 9.36
+        },
+        {
+          "category": "WHAT",
+          "count": 31,
+          "pct": 2.99
+        },
+        {
+          "category": "HELP",
+          "count": 26,
+          "pct": 2.51
+        },
+        {
+          "category": "FOOD",
+          "count": 23,
+          "pct": 2.22
+        },
+        {
+          "category": "WATER",
+          "count": 21,
+          "pct": 2.03
+        },
+        {
+          "category": "HOW",
+          "count": 20,
+          "pct": 1.93
+        },
+        {
+          "category": "COLLEGE_SCHOOL",
+          "count": 18,
+          "pct": 1.74
+        },
+        {
+          "category": "NOT",
+          "count": 16,
+          "pct": 1.54
+        },
+        {
+          "category": "NICE",
+          "count": 15,
+          "pct": 1.45
+        }
+      ]
+    }
+  }
+}

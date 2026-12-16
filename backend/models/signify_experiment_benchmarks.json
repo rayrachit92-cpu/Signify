@@ -1,0 +1,127 @@
+{
+  "generated_at": "2026-12-16T14:38:23+0530",
+  "case2_personalization": {
+    "base_checkpoint": "isolated_sign_model_v3.pt",
+    "adaptation_examples_count": 35,
+    "heldout_eval_count": 134,
+    "adapted_subset_eval_count": 40,
+    "general_accuracy_pct": 25.37,
+    "personalized_accuracy_pct": 25.37,
+    "accuracy_delta_pct": 0.0,
+    "adapted_classes_general_acc_pct": 32.5,
+    "adapted_classes_personalized_acc_pct": 35.0,
+    "base_latency_ms_per_sample": 0.0147,
+    "personalized_latency_ms_per_sample": 0.0092,
+    "adapter_validation_gate": {
+      "updated": true,
+      "status": "accepted",
+      "version_num": 1,
+      "active_version": 1,
+      "num_examples": 35,
+      "baseline_val_acc": 0.75,
+      "personalized_val_acc": 0.75,
+      "general_regression": 0.0,
+      "notes": "Candidate v1 passed validation (user val 75.0% -> 75.0%, gen regression 0.00%)."
+    }
+  },
+  "case3_offline": {
+    "tts_status": {
+      "offline_tts_ready": true,
+      "engine": "macos_say",
+      "platform": "Darwin",
+      "cache_dir": "/Users/rachitray/Downloads/SignBridge_AI_ISL_Dataset_Project/backend/data/tts_cache"
+    },
+    "asr_status": {
+      "offline_asr_ready": true,
+      "engine": "vosk",
+      "vosk_installed": true,
+      "model_dir": "/Users/rachitray/Downloads/SignBridge_AI_ISL_Dataset_Project/backend/models/asr/vosk-model-small-en-in-0.4",
+      "model_name": "vosk-model-small-en-in-0.4",
+      "model_exists": true,
+      "language": "en-IN (Indian English)",
+      "licence": "Apache-2.0"
+    },
+    "asr_offline_inference_ok": true,
+    "asr_latency_ms": 228.67
+  },
+  "case4_speech_to_sign": {
+    "library_indexed_clips": 298,
+    "test_utterances": 10,
+    "correct_routing_count": 10,
+    "correct_routing_rate_pct": 100.0,
+    "unsupported_phrases_correctly_flagged": 2,
+    "avg_lookup_latency_ms": 3.269,
+    "cases": [
+      {
+        "utterance": "are you free today",
+        "expected_match": true,
+        "matched": true,
+        "gloss": "YOU FREE TODAY",
+        "latency_ms": 4.44
+      },
+      {
+        "utterance": "bring water for me",
+        "expected_match": true,
+        "matched": true,
+        "gloss": "BRING WATER ME",
+        "latency_ms": 3.41
+      },
+      {
+        "utterance": "please bring me water",
+        "expected_match": true,
+        "matched": true,
+        "gloss": "BRING WATER ME",
+        "latency_ms": 3.06
+      },
+      {
+        "utterance": "thank you so much",
+        "expected_match": true,
+        "matched": true,
+        "gloss": "THANK YOU SO MUCH",
+        "latency_ms": 2.99
+      },
+      {
+        "utterance": "do not worry",
+        "expected_match": true,
+        "matched": true,
+        "gloss": "DO NOT WORRY",
+        "latency_ms": 3.02
+      },
+      {
+        "utterance": "hi how are you",
+        "expected_match": true,
+        "matched": true,
+        "gloss": "HI HOW YOU",
+        "latency_ms": 3.18
+      },
+      {
+        "utterance": "what happened",
+        "expected_match": true,
+        "matched": true,
+        "gloss": "WHAT HAPPENED",
+        "latency_ms": 3.04
+      },
+      {
+        "utterance": "tell me the truth",
+        "expected_match": true,
+        "matched": true,
+        "gloss": "TELL ME TRUTH",
+        "latency_ms": 3.16
+      },
+      {
+        "utterance": "need emergency ambulance at airport",
+        "expected_match": false,
+        "matched": false,
+        "gloss": null,
+        "latency_ms": 3.12
+      },
+      {
+        "utterance": "open the neural network textbook",
+        "expected_match": false,
+        "matched": false,
+        "gloss": null,
+        "latency_ms": 3.28
+      }
+    ]
+  }
+}

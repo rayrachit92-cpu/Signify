@@ -1,0 +1,101 @@
+============================================================
+  SignBridge AI – Comprehensive Model Evaluation Report
+============================================================
+Model Architecture  : BiLSTM-CTC (input=126, hidden=128, layers=2)
+Output Classes      : 168 (167 tokens + 1 CTC blank)
+Trained Checkpoint  : /Users/rachitray/Downloads/SignBridge_AI_ISL_Dataset_Project/backend/models/isl_bilstm_ctc.pt
+Blank Bias (idx 0)  : 2.5107
+YOU Bias (idx 165)  : 0.0723
+Blank > YOU Bias?   : True (prevents phantom YOU on empty input)
+============================================================
+
+--- VAL SET EVALUATION (N=97) ---
+Word Error Rate (WER) : 0.9096 (90.96%)
+Exact Sequence Match  : 1.03% (1/97)
+Distinct Predictions  : 20 unique phrases predicted
+
+Sample Predictions:
+  [1] Expected : YOU FREE TODAY
+      Predicted: SERVE FOOD
+  [2] Expected : YOU HIDE SOMETHING
+      Predicted: PREPARE FOOD
+  [3] Expected : BRING WATER ME
+      Predicted: YOU
+  [4] Expected : I HELP YOU
+      Predicted: YOU
+  [5] Expected : YOU REPEAT PLEASE
+      Predicted: YOU
+  [6] Expected : COMB YOU HAIR
+      Predicted: SERVE FOOD
+
+Top Predicted Classes:
+  YOU                            : 51 (52.6%)
+  YOU FOOD                       : 11 (11.3%)
+  ME AGREE                       : 7 (7.2%)
+  CONGRATULATIIONS               : 6 (6.2%)
+  SERVE FOOD                     : 3 (3.1%)
+  SERVE YOU                      : 2 (2.1%)
+  YOUR YOU                       : 2 (2.1%)
+  AFRAID THAT                    : 2 (2.1%)
+
+--- TEST SET EVALUATION (N=97) ---
+Word Error Rate (WER) : 0.9067 (90.67%)
+Exact Sequence Match  : 1.03% (1/97)
+Distinct Predictions  : 17 unique phrases predicted
+
+Sample Predictions:
+  [1] Expected : YOU FREE TODAY
+      Predicted: ME AGREE
+  [2] Expected : YOU HIDE SOMETHING
+      Predicted: YOU
+  [3] Expected : BRING WATER ME
+      Predicted: CONGRATULATIIONS
+  [4] Expected : I HELP YOU
+      Predicted: HELP YOU
+  [5] Expected : YOU REPEAT PLEASE
+      Predicted: YOU
+  [6] Expected : COMB YOU HAIR
+      Predicted: OF SLEEP
+
+Top Predicted Classes:
+  YOU                            : 50 (51.5%)
+  ME AGREE                       : 12 (12.4%)
+  CONGRATULATIIONS               : 9 (9.3%)
+  YOU FOOD                       : 9 (9.3%)
+  HELP YOU                       : 3 (3.1%)
+  SERVE YOU                      : 2 (2.1%)
+  PREPARE BED                    : 2 (2.1%)
+  OF SLEEP                       : 1 (1.0%)
+
+--- TRAIN SET EVALUATION (N=293) ---
+Word Error Rate (WER) : 0.8726 (87.26%)
+Exact Sequence Match  : 2.39% (7/293)
+Distinct Predictions  : 39 unique phrases predicted
+
+Sample Predictions:
+  [1] Expected : YOU FREE TODAY
+      Predicted: ME AGREE
+  [2] Expected : YOU FREE TODAY
+      Predicted: FREE SLEEP
+  [3] Expected : YOU FREE TODAY
+      Predicted: ME AGREE
+  [4] Expected : YOU HIDE SOMETHING
+      Predicted: YOU
+  [5] Expected : YOU HIDE SOMETHING
+      Predicted: YOU
+  [6] Expected : YOU HIDE SOMETHING
+      Predicted: PREPARE BED
+
+Top Predicted Classes:
+  YOU                            : 152 (51.9%)
+  ME AGREE                       : 28 (9.6%)
+  YOU FOOD                       : 22 (7.5%)
+  CONGRATULATIIONS               : 19 (6.5%)
+  HELP YOU                       : 9 (3.1%)
+  SERVE FOOD                     : 7 (2.4%)
+  PREPARE BED                    : 6 (2.0%)
+  YOUR YOU                       : 5 (1.7%)
+
+============================================================
+Note: Evaluation performed on continuous sequence recognition using CTC.
+============================================================

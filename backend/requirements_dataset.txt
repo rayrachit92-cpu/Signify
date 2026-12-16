@@ -1,0 +1,1 @@
+opencv-python>=4.9\nmediapipe>=0.10.14\npandas>=2.2\n

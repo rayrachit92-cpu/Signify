@@ -1,0 +1,51 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Large raw datasets
+backend/data/ISL_CSLRT_Corpus/
+datasets/raw/
+datasets/extracted/
+
+# Generated training data
+backend/data/*.npz
+backend/data/*_manifest*.csv
+
+# Generated caches
+backend/data/cache/
+
+
+# Generated cache and temporary data
+backend/data/.cache_frame_features/
+backend/data/tts_cache/
+datasets/processed/
+frontend/tsconfig.tsbuildinfo

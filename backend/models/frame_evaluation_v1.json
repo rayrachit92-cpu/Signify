@@ -1,0 +1,10 @@
+{
+  "exact_match_pct": 0.0,
+  "exact_matches": 0,
+  "total_samples": 61,
+  "word_error_rate_pct": 100.0,
+  "total_word_errors": 190,
+  "total_reference_tokens": 190,
+  "distinct_tokens_predicted": 0,
+  "top_5_predictions": []
+}

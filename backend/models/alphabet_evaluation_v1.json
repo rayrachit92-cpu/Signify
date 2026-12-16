@@ -1,0 +1,183 @@
+{
+  "model_key": "alphabet_v1",
+  "model_type": "AlphabetResidualMLP",
+  "num_classes": 26,
+  "input_features": 126,
+  "feature_config": {
+    "name": "hand_126_scaled_v2",
+    "feature_dim": 126,
+    "hand_dim": 126,
+    "pose_dim": 0,
+    "face_dim": 0,
+    "wrist_relative": true,
+    "scale_normalize": true,
+    "canonical_handedness": true,
+    "version": "2.0"
+  },
+  "best_epoch": 43,
+  "best_val_accuracy": 78.2,
+  "test_top1_accuracy": 76.14,
+  "macro_precision": 76.15,
+  "macro_recall": 76.46,
+  "macro_f1": 76.17,
+  "avg_inference_latency_ms": 0.007,
+  "total_test_samples": 1186,
+  "per_class_metrics": {
+    "A": {
+      "support": 43,
+      "precision": 90.7,
+      "recall": 90.7,
+      "f1": 90.7
+    },
+    "B": {
+      "support": 60,
+      "precision": 86.89,
+      "recall": 88.33,
+      "f1": 87.6
+    },
+    "C": {
+      "support": 53,
+      "precision": 89.58,
+      "recall": 81.13,
+      "f1": 85.15
+    },
+    "D": {
+      "support": 45,
+      "precision": 84.62,
+      "recall": 73.33,
+      "f1": 78.57
+    },
+    "E": {
+      "support": 46,
+      "precision": 63.04,
+      "recall": 63.04,
+      "f1": 63.04
+    },
+    "F": {
+      "support": 44,
+      "precision": 76.92,
+      "recall": 68.18,
+      "f1": 72.29
+    },
+    "G": {
+      "support": 39,
+      "precision": 79.49,
+      "recall": 79.49,
+      "f1": 79.49
+    },
+    "H": {
+      "support": 48,
+      "precision": 81.13,
+      "recall": 89.58,
+      "f1": 85.15
+    },
+    "I": {
+      "support": 46,
+      "precision": 72.55,
+      "recall": 80.43,
+      "f1": 76.29
+    },
+    "J": {
+      "support": 53,
+      "precision": 66.0,
+      "recall": 62.26,
+      "f1": 64.08
+    },
+    "K": {
+      "support": 46,
+      "precision": 72.55,
+      "recall": 80.43,
+      "f1": 76.29
+    },
+    "L": {
+      "support": 44,
+      "precision": 90.91,
+      "recall": 90.91,
+      "f1": 90.91
+    },
+    "M": {
+      "support": 50,
+      "precision": 59.18,
+      "recall": 58.0,
+      "f1": 58.59
+    },
+    "N": {
+      "support": 48,
+      "precision": 54.35,
+      "recall": 52.08,
+      "f1": 53.19
+    },
+    "O": {
+      "support": 47,
+      "precision": 77.36,
+      "recall": 87.23,
+      "f1": 82.0
+    },
+    "P": {
+      "support": 54,
+      "precision": 89.13,
+      "recall": 75.93,
+      "f1": 82.0
+    },
+    "Q": {
+      "support": 46,
+      "precision": 73.91,
+      "recall": 73.91,
+      "f1": 73.91
+    },
+    "R": {
+      "support": 48,
+      "precision": 80.43,
+      "recall": 77.08,
+      "f1": 78.72
+    },
+    "S": {
+      "support": 40,
+      "precision": 87.5,
+      "recall": 87.5,
+      "f1": 87.5
+    },
+    "T": {
+      "support": 49,
+      "precision": 87.5,
+      "recall": 85.71,
+      "f1": 86.6
+    },
+    "U": {
+      "support": 34,
+      "precision": 81.58,
+      "recall": 91.18,
+      "f1": 86.11
+    },
+    "V": {
+      "support": 31,
+      "precision": 76.47,
+      "recall": 83.87,
+      "f1": 80.0
+    },
+    "W": {
+      "support": 41,
+      "precision": 70.21,
+      "recall": 80.49,
+      "f1": 75.0
+    },
+    "X": {
+      "support": 45,
+      "precision": 57.5,
+      "recall": 51.11,
+      "f1": 54.12
+    },
+    "Y": {
+      "support": 47,
+      "precision": 63.04,
+      "recall": 61.7,
+      "f1": 62.37
+    },
+    "Z": {
+      "support": 39,
+      "precision": 67.44,
+      "recall": 74.36,
+      "f1": 70.73
+    }
+  }
+}

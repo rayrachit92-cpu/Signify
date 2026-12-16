@@ -1,0 +1,1 @@
+video_path,text,signer_id,split\nvideos/sample_001.mp4,hello how are you,signer_01,train\nvideos/sample_002.mp4,thank you,signer_02,val\nvideos/sample_003.mp4,where are you going,signer_03,test\n

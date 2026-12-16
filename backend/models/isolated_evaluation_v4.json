@@ -1,0 +1,92 @@
+{
+  "model_name": "Model C v4 (Geometric + Cosine + No-Sign)",
+  "architecture": "IsolatedGeometricClassifier",
+  "feature_config": "hand_126_scaled_v2",
+  "num_classes": 114,
+  "valid_sign_classes": 113,
+  "no_sign_class_id": 113,
+  "best_epoch": 31,
+  "thresholds": {
+    "tau_candidate": 0.28,
+    "tau_final": 0.35,
+    "margin_min": 0.04
+  },
+  "dataset_stats": {
+    "train": {
+      "total": 1402,
+      "valid_signs": 696,
+      "removed_mislabeled_zeros": 38,
+      "negative_total": 706,
+      "neg_empty": 491,
+      "neg_incomplete": 60,
+      "neg_non_sign_jitter": 40,
+      "neg_random_motion": 65,
+      "neg_resting": 50
+    },
+    "val": {
+      "total": 255,
+      "valid_signs": 127,
+      "removed_mislabeled_zeros": 4,
+      "negative_total": 128,
+      "neg_empty": 65,
+      "neg_incomplete": 18,
+      "neg_non_sign_jitter": 12,
+      "neg_random_motion": 18,
+      "neg_resting": 15
+    },
+    "test": {
+      "total": 303,
+      "valid_signs": 162,
+      "removed_mislabeled_zeros": 7,
+      "negative_total": 141,
+      "neg_empty": 57,
+      "neg_incomplete": 24,
+      "neg_non_sign_jitter": 16,
+      "neg_random_motion": 24,
+      "neg_resting": 20
+    }
+  },
+  "test_samples_total": 303,
+  "test_valid_sign_samples": 162,
+  "test_negative_samples": 141,
+  "valid_sign_top1_accuracy_pct": 32.72,
+  "valid_sign_top3_accuracy_pct": 51.85,
+  "valid_sign_macro_f1_pct": 22.13,
+  "valid_sign_precision_pct": 21.84,
+  "valid_sign_recall_pct": 26.72,
+  "nosign_raw_fpr_pct": 2.84,
+  "nosign_gated_fpr_pct": 1.42,
+  "nosign_gated_tnr_pct": 98.58,
+  "per_negative_category_test": {
+    "empty": {
+      "count": 57,
+      "false_positives_raw": 0,
+      "false_positives_gated": 0,
+      "fpr_gated_pct": 0.0
+    },
+    "incomplete": {
+      "count": 24,
+      "false_positives_raw": 0,
+      "false_positives_gated": 0,
+      "fpr_gated_pct": 0.0
+    },
+    "non_sign_jitter": {
+      "count": 16,
+      "false_positives_raw": 0,
+      "false_positives_gated": 0,
+      "fpr_gated_pct": 0.0
+    },
+    "random_motion": {
+      "count": 24,
+      "false_positives_raw": 0,
+      "false_positives_gated": 0,
+      "fpr_gated_pct": 0.0
+    },
+    "resting": {
+      "count": 20,
+      "false_positives_raw": 4,
+      "false_positives_gated": 2,
+      "fpr_gated_pct": 10.0
+    }
+  }
+}

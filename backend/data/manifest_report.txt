@@ -1,0 +1,20 @@
+SignBridge AI dataset manifest report
+Corpus root exists: True
+Rows in video workbook: 492
+Gloss mapping rows: 101
+Unique normalized gloss sentence keys: 101
+Valid video+gloss rows written: 487
+Missing video paths: 0
+Missing gloss mappings: 5
+
+NOTE: signer_id is blank because the inspected workbook did not expose signer IDs.
+Do not claim signer-independent evaluation until signer IDs are sourced.
+
+First missing video paths:
+
+First sentences without gloss mappings:
+  which collegeschool are you from
+  which collegeschool are you from
+  which collegeschool are you from
+  which collegeschool are you from
+  which collegeschool are you from
